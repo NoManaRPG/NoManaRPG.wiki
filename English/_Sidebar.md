@@ -1,3 +1,2 @@
-[[English Wiki!|Welcome]]
+Asad
 
-[[Português Wiki!|Bem-vindo]]
