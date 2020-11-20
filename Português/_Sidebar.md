@@ -1,3 +1,1 @@
-# Como jogar
-# Outros
-asd
+Como Jogar
