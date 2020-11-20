@@ -1,3 +1,3 @@
-[Click here for English Wiki!]()
+# [[English Wiki!|Welcome]]
 
-[Clique aqui para a wiki em Português!](/Português/Bem-vindo.md)
+# [[Português Wiki!|Bem-vindo]]
