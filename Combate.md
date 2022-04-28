@@ -1,4 +1,5 @@
 # Como funciona o combate
+## PA e Equilibrio
 
 Todo combate independente da forma, é baseado em turnos. 
 
