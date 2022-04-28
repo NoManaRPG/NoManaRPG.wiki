@@ -15,4 +15,9 @@ A recuperação de equilibrio mental é baseado na constituição e inteligencia
 
 > Note que receber ataques, também custam equilibrio físico para tentar desviar, então cuidado para não ficar sem nenhum.
 
+***
+Quando for a vez do jogador atacar, ele precisará escolher entre ataques físicos ou mágicos para serem executados no inimigo. 
+
+Note que será feito a verificação de equilibrio no momento do ataque. Se você não tiver equilibrio o suficiente, o seu ataque falhará e você ficará penalizado por um turno sem poder receber equilibrio novamente.
+
 
