@@ -1,3 +1,1 @@
-# [[English Wiki!|Welcome]]
-
-# [[Português Wiki!|Bem-vindo]]
+# Bem-vindo!
